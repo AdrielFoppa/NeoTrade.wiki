@@ -89,10 +89,10 @@
 
 #### Exemplos
 
-- `feat: adicionar verificação de email no cadastro`
-- `fix: corrigir erro na autenticação`
-- `docs: atualizar documento de requisitos`
-- `refactor: otimizar performance da consulta de usuários`
+- `feat: visualizacao de ativos`
+- `fix: corrigir bug na analise de ia`
+- `docs: atualizar diagrama de casos de uso`
+- `refactor: otimizar performance das operacoes de compra e venda`
 
 ### 4.5 Auditorias de GCS
 
