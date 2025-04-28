@@ -50,6 +50,7 @@
 - **/src**: Diretório contendo o código-fonte organizado por camadas ou módulos.
 - **/scripts**: Scripts auxiliares para automação de tarefas.
 - **/diagrams**: Armazenamento de diagramas UML.
+- **/docs**: Armazenamento documentos relacionados à gestão/engenharia do projeto.
 - **/config**: Arquivos de configuração de ambiente.
 - **/testes**: Planos de testes e evidências de execução.
 - **/logs**: Arquivos de registros de execução.
