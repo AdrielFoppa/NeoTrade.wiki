@@ -1,5 +1,3 @@
-# 📚 Plano de Gerenciamento de Configuração (GCS)
-
 ## 1. Itens de Configuração (ICs)
 
 ### Tabela de Itens de Configuração
