@@ -4,14 +4,14 @@
 
 | Nome do IC                              | Motivo da Inclusão                                                       | Responsável |
 |-----------------------------------------|--------------------------------------------------------------------------|-------------|
-| Canvas                                  | Define o escopo inicial e os principais objetivos do projeto.             | GERENTE     |
+| Canvas                                  | Define o escopo inicial e os principais objetivos do projeto.             | PO     |
 | Documento de Requisitos Não Funcionais  | Especifica claramente as funções e restrições do sistema.                | PO          |
-| Relatório de Análise de Riscos           | Mapeia e avalia os riscos que podem afetar o projeto.                    | GERENTE     |
+| Relatório de Análise de Riscos           | Mapeia e avalia os riscos que podem afetar o projeto.                    | PO     |
 | Diagrama de Casos de Uso                 | Representa visualmente os fluxos de interação, arquitetura e estrutura do sistema. | DEV         |
-| Documento de Regras de Negócio           | Estabelece diretrizes específicas para cada contexto de negócio.         | GERENTE     |
-| Modelo To Be                             | Descreve o estado final ideal do sistema após a implementação.           | GERENTE     |
-| Plano de Gerenciamento de Configuração  | Define os processos de controle e versionamento dos ICs.                 | GERENTE     |
-| Cronograma de Entregas                  | Planeja e acompanha os prazos e marcos do projeto.                       | GERENTE     |
+| Documento de Regras de Negócio           | Estabelece diretrizes específicas para cada contexto de negócio.         | PO     |
+| Modelo To Be                             | Descreve o estado final ideal do sistema após a implementação.           | PO     |
+| Plano de Gerenciamento de Configuração  | Define os processos de controle e versionamento dos ICs.                 | PO     |
+| Cronograma de Entregas                  | Planeja e acompanha os prazos e marcos do projeto.                       | SCRUM MASTER     |
 | Código-fonte (Frontend e Backend)       | Realiza a implementação das funcionalidades descritas nos requisitos.    | DEV         |
 | Scripts para Banco de Dados             | Automatizam a criação e atualização do banco de dados.                   | DEV         |
 | Configurações de Ambiente               | Padronizam os ambientes de desenvolvimento, testes e produção.           | DEV         |
