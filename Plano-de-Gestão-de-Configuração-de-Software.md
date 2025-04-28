@@ -31,16 +31,15 @@
 
 ### Padrão de Nomenclatura
 
-- **Documentos**: `DOC_<Categoria>_<Descrição>_v<versão>.<extensão>`
-- **Códigos**: `SRC_<Módulo>_<Função>_v<versão>.<extensão>`
-- **Scripts**: `SCRIPT_<Finalidade>_v<versão>.<extensão>`
-- **Diagramas**: `DIAG_<Tipo>_<Descrição>_v<versão>.<extensão>`
+- **Documentos**: `<Nome>_v<versão>.<extensão>`
+- **Códigos**: `<Nome>_v<versão>.<extensão>`
+- **Scripts**: `<Nome>_v<versão>.<extensão>`
+- **Diagramas**: `<Nome>_v<versão>.<extensão>`
 
 ### Exemplos
 
-- `DOC_RequisitosFuncionais_v1.0.pdf`
-- `SRC_Backend_Autenticacao_v1.2.py`
-- `DIAG_CasoDeUso_Consulta_v1.0.png`
+- `Servicos_v1.0.drawio`
+- `uc-diagram_v1.2.png`
 
 ---
 
