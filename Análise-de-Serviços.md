@@ -24,35 +24,7 @@
 ---
 
 ### 2.2 Serviços Candidatos Identificados
-
-**<<Serviço Ativo>>**  
-- Visualizar ativos  
-- Visualizar ativos disponíveis  
-- Vender ativos  
-- Comprar ativos  
-- Recuperar ativos disponíveis para compra  
-- Recuperar ativos da carteira  
-
-**<<Serviço LLM>>**  
-- Realizar conversa com LLM especializado  
-
-**<<Serviço Recomendar com IA>>**  
-- Analisar mercado com IA  
-- Recomendar com IA  
-
-**<<Serviço Enviar Notificações>>**  
-- Enviar informação de sistema fora do ar  
-
-**<<Serviço Cliente>>**  
-- Conferir dados  
-- Cadastrar cliente  
-- Criar nova carteira  
-- Autenticar usuário (multifator)  
-- Verificar saldo  
-- Atualizar saldo  
-
-![Descrição da imagem](caminho/para/imagem2.png)  
-*Legenda da imagem, se necessário.*
+<img src="https://github.com/user-attachments/assets/ff9422a3-a7b8-4d1a-bb32-1adb5604d6d6" width="50%" />
 
 ---
 
@@ -60,9 +32,6 @@
 **Tarefa:** Serviço Recomendar com IA  
 **Entidade:** Serviço Cliente, Serviço Ativo, Serviço LLM  
 **Utilitário:** Serviço Enviar Notificações  
-
-![Descrição da imagem](caminho/para/imagem3.png)  
-*Legenda da imagem, se necessário.*
 
 ---
 
@@ -87,6 +56,3 @@
 | Ativo                      | Verificar cotação atual                | Existe parcialmente, APIs de cripto, sendo necessário implementar uma integração |
 | Cliente                    | Atualizar saldo                        | Não existe                                                                       |
 | Enviar notificações        | Enviar notificação de sistema fora do ar| Não existe                                                                       |
-
-![Descrição da imagem](caminho/para/imagem4.png)  
-*Legenda da imagem, se necessário.*
