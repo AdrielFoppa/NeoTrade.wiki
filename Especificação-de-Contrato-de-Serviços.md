@@ -37,4 +37,293 @@
 | Capacidade de processamento| 100 requisições/segundo                                                                |
 | Suporte técnico            | Disponível todos os dias, das 9h às 18h, com resposta em até 1 dia útil                |
 
+## Serviço Carteira  
+### Carteira - Descrição  
+| Descrição: |                              |
+|------------|------------------------------|
+| Domínio    | Mercado Financeiro           |
+| Taxonomia  | Serviço Entidade             |
+| Operações  | + Criar nova carteira<br>+ Recuperar ativos da carteira |
+### Carteira - Esquema de Mensagens
+Não há esquema de mensagens
 
+### Carteira - Interface de Serviço
+| << Interface Serviço >><br>Carteira |
+|----------------------------------|
+| + Criar nova carteira<br>**Input**: IdCliente: string<br>**Output**: Status: int |
+| + Recuperar ativos da carteira<br>**Input**: IdCliente: string<br>**Output**: Ativos: Lista<Ativos> |
+
+### Carteira - Políticas de serviço
+| Política        | Como                                               |
+|----------------|----------------------------------------------------|
+| Autenticação   | Necessária para todas as operações                 |
+| Autorização    | Qualquer usuário logado no sistema                 |
+| Criptografia   | Criptografia das mensagens para maior segurança.   |
+| Limites de Uso | 5 requisições/segundo por usuário.                 |
+
+### Carteira - Service Level Agreements
+| SLA                        | Como                                                                                   |
+|----------------------------|----------------------------------------------------------------------------------------|
+| Disponibilidade            | 99,999% do tempo                                                                       |
+| Tempo de Resposta          | Não deve ultrapassar 500ms em 99% das chamadas                                         |
+| Taxa de Sucesso            | Taxa mínima de sucesso de 99,99%                                                       |
+| Capacidade de processamento| 10000 requisições/segundo                                                              |
+| Suporte técnico            | Disponível todos os dias, das 9h às 18h, com resposta em até 1 dia útil                |
+
+
+## Serviço LLM
+### LLM - Descrição
+| Descrição: |                                                  |
+|------------|--------------------------------------------------|
+| Domínio    | Mercado Financeiro                               |
+| Taxonomia  | Serviço Entidade                                 |
+| Operações  | + Realizar conversa com LLM especializada        |
+
+### LLM - Esquema de Mensagens
+Não há esquema de mensagens
+
+### LLM - Interface de Serviço
+| <<Interface Serviço>><br>LLM |
+|-----------------------------|
+| + Realizar conversa com LLM especializado<br>**Input**: Prompt: string<br>**Output**: RespostaLLM: string |
+
+### LLM - Política de Serviço
+| Política        | Como                                                                 |
+|----------------|----------------------------------------------------------------------|
+| Autenticação   | Utilização de multifator via email e OAuth                           |
+| Autorização    | Qualquer pessoa pode se cadastrar                                     |
+| Criptografia   | Criptografia de senhas ao inserir no Banco de Dados.                 |
+| Limites de Uso | Não há, já que o banco de dados seria escalável de acordo com a demanda. |
+
+### LLM - Service Level Agreements
+| SLA                        | Como                                                                                   |
+|----------------------------|----------------------------------------------------------------------------------------|
+| Disponibilidade            | 99,9% do tempo                                                                         |
+| Tempo de Resposta          | Não deve ultrapassar 1500ms em 99% das chamadas                                        |
+| Taxa de Sucesso            | Taxa mínima de sucesso de 99,99%                                                       |
+| Capacidade de processamento| 100 requisições/segundo                                                                |
+| Suporte técnico            | Disponível todos os dias, das 9h às 18h, com resposta em até 1 dia útil                |
+
+## Serviço Ativo
+### Ativo - Descrição
+| Descrição: |                                                                 |
+|------------|-----------------------------------------------------------------|
+| Domínio    | Mercado Financeiro                                              |
+| Taxonomia  | Serviço Entidade                                                |
+| Operações  | + Visualizar ativos<br>+ Visualizar ativos disponíveis<br>+ Recuperar ativos disponíveis para compra<br>+ Verificar cotação atual |
+
+### Ativo - Esquema de Mensagens
+Não há esquema de mensagens
+
+### Ativo - Interface de Serviço
+| <<Interface Serviço>><br>Ativo |
+|--------------------------------|
+| + Visualizar ativos<br>**Input**: IdCliente: string<br>**Output**: Ativos: Lista<Ativos> |
+| + Visualizar ativos disponíveis<br>**Input**: IdCliente: string<br>**Output**: AtivosDisponíveis: Lista<Ativos> |
+| + Recuperar ativos disponíveis para compra<br>**Input**: IdCliente: string<br>**Output**: AtivosDisponíveis: Lista<Ativos> |
+| + Verificar cotação atual<br>**Input**: IdAtivo: int<br>**Output**: Valor: int |
+
+### Ativo - Política de Serviço
+| Política        | Como                                                             |
+|----------------|------------------------------------------------------------------|
+| Autenticação   | Necessária para todas as operações                               |
+| Autorização    | Qualquer usuário logado no sistema                               |
+| Criptografia   | Criptografia das mensagens para maior segurança.                 |
+| Limites de Uso | 100 requisições/segundo por usuário.                             |
+
+### Ativo - Service Level Agreements
+| SLA                        | Como                                                                                   |
+|----------------------------|----------------------------------------------------------------------------------------|
+| Disponibilidade            | 99,9999% do tempo                                                                       |
+| Tempo de Resposta          | Não deve ultrapassar 100ms em 99% das chamadas                                         |
+| Taxa de Sucesso            | Taxa mínima de sucesso de 99,99%                                                       |
+| Capacidade de processamento| 10000 requisições/segundo                                                              |
+| Suporte técnico            | Disponível todos os dias, das 9h às 18h, com resposta em até 1 dia útil                |
+
+## Serviço Negociar Ativos
+### Negociar Ativos - Descrição
+| Descrição: |                                                                 |
+|------------|-----------------------------------------------------------------|
+| Domínio    | Mercado Financeiro                                              |
+| Taxonomia  | Serviço Tarefa                                                  |
+| Operações  | + Vender ativos<br>+ Verificar saldo<br>+ Atualizar saldo<br>+ Comprar ativos |
+
+### Negociar Ativos - Esquema de Mensagens
+| << Mensagem >><br>DadosNegociaAtivos |
+|-----------------------------------|
+| - Id: string                      |
+| - Valor: int                      |
+| - Quantidade: int                 |
+| - IdCliente: string               |
+
+| << Mensagem >><br>DadosAtualizaçãoSaldo |
+|--------------------------------------|
+| - NovoValor: int                     |
+| - IdCliente: string                  |
+
+### Negociar Ativos - Interface de Serviço
+| << Interface Serviço >><br>Negociar Ativos |
+|-----------------------------------------|
+| + Vender ativos<br>**Input**: DadosNegociaAtivos<br>**Output**: Status: int |
+| + Verificar saldo<br>**Input**: IdCliente: string<br>**Output**: Saldo: int |
+| + Atualizar saldo<br>**Input**: DadosAtualizaçãoSaldo<br>**Output**: NovoSaldo: int |
+| + Comprar ativos<br>**Input**: DadosNegociaAtivos<br>**Output**: Status: int |
+
+### Negociar Ativos - Políticas de Serviço
+| Política        | Como                                                             |
+|----------------|------------------------------------------------------------------|
+| Autenticação   | Necessária para todas as operações                               |
+| Autorização    | Qualquer usuário logado no sistema                               |
+| Criptografia   | Criptografia das mensagens para maior segurança.                 |
+| Limites de Uso | 100 requisições/segundo por usuário.                             |
+
+### Negociar Ativos - Service Level Agreements
+| SLA                        | Como                                                                                   |
+|----------------------------|----------------------------------------------------------------------------------------|
+| Disponibilidade            | 99,9999% do tempo                                                                      |
+| Tempo de Resposta          | Não deve ultrapassar 100ms em 99% das chamadas                                         |
+| Taxa de Sucesso            | Taxa mínima de sucesso de 99,99%                                                       |
+| Capacidade de processamento| 10000 requisições/segundo                                                              |
+| Suporte técnico            | Disponível todos os dias, das 9h às 18h, com resposta em até 1 dia útil                |
+
+## Serviço Recomendar com IA
+### Recomendar com IA - Descrição 
+| Descrição: |                                                                 |
+|------------|-----------------------------------------------------------------|
+| Domínio    | Mercado Financeiro                                              |
+| Taxonomia  | Serviço Tarefa                                                  |
+| Operações  | + Analisar mercado com IA<br>+ Recomendar com IA                |
+
+### Recomendar com IA - Esquema de Mensagens 
+Não há esquema de mensagens 
+
+### Recomendar com IA - Interface de Serviço
+| <<Interface Serviço>><br>Recomendar com IA |
+|-------------------------------------------|
+| + Analisar mercado com IA<br>**Input**: Ativos: Lista<Ativos><br>**Output**: Status: int |
+| + Recomendar com IA<br>**Input**: IdCliente: string<br>**Output**: Ativos: Lista<Ativos> |
+
+### Recomendar com IA - Política de Serviço
+| Política        | Como                                             |
+|----------------|--------------------------------------------------|
+| Autenticação   | Necessária para todas as operações               |
+| Autorização    | Qualquer usuário logado no sistema               |
+| Criptografia   | Não há.                                          |
+| Limites de Uso | 1 requisição/segundo por usuário                 |
+
+### Recomendar com IA - Service Level Agreements
+| SLA                        | Como                                                                                   |
+|----------------------------|----------------------------------------------------------------------------------------|
+| Disponibilidade            | 99% do tempo                                                                           |
+| Tempo de Resposta          | Não deve ultrapassar 1000ms em 90% das chamadas                                        |
+| Taxa de Sucesso            | Taxa mínima de sucesso de 90%                                                          |
+| Capacidade de processamento| 100 requisições/segundo                                                                |
+| Suporte técnico            | Disponível todos os dias, das 9h às 18h, com  resposta de até 1 dia útil               |
+
+## Serviço Enviar Notificações
+### Enviar Notificações - Descrição 
+| Descrição: |                                                                 |
+|------------|-----------------------------------------------------------------|
+| Domínio    | Mercado Financeiro                                              |
+| Taxonomia  | Serviço Utilitário                                              |
+| Operações  | + Enviar informação de sistema fora do ar                       |
+
+### Enviar Notificações - Esquema de Mensagens
+Não há esquema de mensagens
+
+### Enviar Notificações - Interface de Serviço
+| << Interface Serviço >><br>Enviar Notificações |
+|---------------------------------------------|
+| + Enviar informação de sistema fora do ar<br>**Input**: Status: int<br>**Output**: Mensagem: string |
+ 
+### Enviar Notificações - Políticas de Serviço 
+| Política        | Como                                              |
+|----------------|---------------------------------------------------|
+| Autenticação   | Necessária para todas as operações                |
+| Autorização    | Qualquer usuário logado no sistema                |
+| Criptografia   | Não há.                                           |
+| Limites de Uso | 10 requisições/segundo por usuário                |
+
+### Enviar Notificações - Service Level Agreements
+| SLA                        | Como                                                                                   |
+|----------------------------|----------------------------------------------------------------------------------------|
+| Disponibilidade            | 99% do tempo                                                                           |
+| Tempo de Resposta          | Não deve ultrapassar 1000ms em 90% das chamadas                                        |
+| Taxa de Sucesso            | Taxa mínima de sucesso de 90%                                                          |
+| Capacidade de processamento| 100 requisições/segundo                                                                |
+| Suporte técnico            | Disponível todos os dias, das 9h às 18h, com resposta em até 1 dia útil                |
+
+## Serviço Validar Dados
+### Validar Dados - Descrição 
+| Descrição: |                              |
+|------------|------------------------------|
+| Domínio    | Mercado Financeiro           |
+| Taxonomia  | Serviço Utilitário           |
+| Operações  | + Conferir dados             |
+
+### Validar Dados - Esquema de Mensagens
+Não há esquemas de mensagens
+
+### Validar Dados - Interface de Serviço
+| <<Interface Serviço>><br>Validar Dados |
+|----------------------------------------|
+| + Conferir dados<br>**Input**: <br>DadosCadastroCliente<br>DadosNegociaAtivos<br>DadosAtualizaçãoSaldo<br>**Output**: Status: int |
+
+### Validar Dados - Políticas de Serviço 
+| Política        | Como                                              |
+|----------------|---------------------------------------------------|
+| Autenticação   | Necessária para todas as operações                |
+| Autorização    | Qualquer usuário logado no sistema                |
+| Criptografia   | Não há.                                           |
+| Limites de Uso | 10 requisições/segundo por usuário                |
+
+### Validar Dados - Service Level Agreements
+| SLA                        | Como                                                                                   |
+|----------------------------|----------------------------------------------------------------------------------------|
+| Disponibilidade            | 99% do tempo                                                                           |
+| Tempo de Resposta          | Não deve ultrapassar 1000ms em 90% das chamadas                                        |
+| Taxa de Sucesso            | Taxa mínima de sucesso de 90%                                                          |
+| Capacidade de processamento| 100 requisições/segundo                                                                |
+| Suporte técnico            | Disponível todos os dias, das 9h às 18h, com resposta em até 1 dia útil                |
+
+
+## Serviço Autenticar Usuário
+### Autenticar Usuário - Descrição 
+| Descrição: |                                               |
+|------------|-----------------------------------------------|
+| Domínio    | Mercado Financeiro                            |
+| Taxonomia  | Serviço Utilitário                            |
+| Operações  | + Autenticar usuário (multifator)             |
+
+### Autenticar Usuário - Esquema de Mensagens 
+| << Mensagem >><br>DadosAutenticação |
+|----------------------------------|
+| - Email: string                  |
+| - Senha: string                  |
+
+| << Mensagem >><br>DadosRetornoAutenticação |
+|-----------------------------------------|
+| - Token: string                         |
+| - Erro?: string                         |
+
+### Autenticar Usuário - Interface de Serviço 
+| << Interface Serviço >><br>Autenticar Usuário |
+|--------------------------------------------|
+| + Autenticar Usuário (multifator)<br>**Input**: DadosAutenticação<br>**Output**: DadosRetornoAutenticação |
+
+### Autenticar Usuário - Política de Serviço
+| Política        | Como                                                                 |
+|----------------|----------------------------------------------------------------------|
+| Autenticação   | Utilização de multifator via email e OAuth                           |
+| Autorização    | Qualquer pessoa pode tentar se autenticar.                           |
+| Criptografia   | Criptografia de senhas ao verificar no banco de dados.                 |
+| Limites de Uso | Não há, já que o banco de dados seria escalável de acrodo com a demanda|
+
+### Autenticar Usuário -  Service Level Agreements
+| SLA                        | Como                                                                                   |
+|----------------------------|----------------------------------------------------------------------------------------|
+| Disponibilidade            | 99,9% do tempo                                                                         |
+| Tempo de Resposta          | Não deve ultrapassar 1500ms em 99% das chamadas                                        |
+| Taxa de Sucesso            | Taxa mínima de sucesso de 99,99%                                                       |
+| Capacidade de processamento| 100 requisições/segundo                                                                |
+| Suporte técnico            | Disponível todos os dias, das 9h às 18h, com resposta em até 1 dia útil                |
