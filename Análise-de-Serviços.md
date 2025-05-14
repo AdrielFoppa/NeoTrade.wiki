@@ -24,7 +24,8 @@
 ---
 
 ### 2.2 Serviços Candidatos Identificados
-<img src="https://github.com/user-attachments/assets/ff9422a3-a7b8-4d1a-bb32-1adb5604d6d6" width="50%" />
+<img width="50%" alt="Screenshot 2025-05-14 at 17 39 11" src="https://github.com/user-attachments/assets/4ae8373a-ed6f-4c20-87a1-f43af00123ec" />
+
 
 ---
 
