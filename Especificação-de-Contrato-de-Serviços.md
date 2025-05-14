@@ -327,3 +327,21 @@ Não há esquemas de mensagens
 | Taxa de Sucesso            | Taxa mínima de sucesso de 99,99%                                                       |
 | Capacidade de processamento| 100 requisições/segundo                                                                |
 | Suporte técnico            | Disponível todos os dias, das 9h às 18h, com resposta em até 1 dia útil                |
+
+## Diagrama de Realização de Serviços
+![ativo](https://github.com/user-attachments/assets/4dac7141-8036-4a15-b19d-2e79169371ef)
+![autenticar-usuario](https://github.com/user-attachments/assets/ce53c3a0-ff85-4633-851c-38b5c7715403)
+![carteira](https://github.com/user-attachments/assets/9e81836c-aa76-495c-85c9-da93993fee84)
+![cliente](https://github.com/user-attachments/assets/66ebf9c9-ac7f-42c8-82b9-0e90f68cf909)
+![llm](https://github.com/user-attachments/assets/79662abd-b7c7-4e42-9ded-b36257e1f1a1)
+![neg-ativos](https://github.com/user-attachments/assets/7b0687fd-eacc-46a1-b9aa-93918e749777)
+![rec-ia](https://github.com/user-attachments/assets/f7293c96-66ce-4786-a933-a19c406a9ecc)
+![ativo](https://github.com/user-attachments/assets/eaf6d780-c63e-4550-bbab-c21f1694d58c)
+![autenticar-usuario](https://github.com/user-attachments/assets/f5b4865b-b96b-48b5-afe1-cd627720ac20)
+![carteira](https://github.com/user-attachments/assets/cc718ce2-b742-4ce2-813c-a7ca0bbd8705)
+![cliente](https://github.com/user-attachments/assets/c55c1b84-0c00-4e27-b0b2-fa0fdc739ca8)
+![llm](https://github.com/user-attachments/assets/500502a7-4f03-4dff-babd-c9e33a06c0bc)
+![neg-ativos](https://github.com/user-attachments/assets/f8276ae9-1aac-4146-836d-e795f6942193)
+![rec-ia](https://github.com/user-attachments/assets/174ccf4d-685a-4baf-8608-a0b14a10cbd3)
+![WhatsApp Image 2025-05-14 at 17 58 59](https://github.com/user-attachments/assets/9dc9e72f-fd99-46a8-a16a-5a27df89773d)
+![WhatsApp Image 2025-05-14 at 18 01 20](https://github.com/user-attachments/assets/bb1c9df8-20ab-4625-bcb9-43c4ce44a86b)
