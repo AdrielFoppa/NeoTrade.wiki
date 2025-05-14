@@ -10,7 +10,7 @@
 | Autenticar usuário (multifator)        | X            | X            |
 | Visualizar ativos                      | X            | X            |
 | Visualizar ativos disponíveis          | X            | X            |
-| Vender ativos                          | X            | X            |
+| Vender ativos                          |             | X            |
 | Comprar ativos                         | X            | X            |
 | Recomendar com IA                      | X            | X            |
 | Realizar conversa com LLM especializada| X            | X            |
