@@ -30,9 +30,9 @@
 ---
 
 ### 2.3 Camada de Serviços  
-**Tarefa:** Serviço Recomendar com IA  
-**Entidade:** Serviço Cliente, Serviço Ativo, Serviço LLM  
-**Utilitário:** Serviço Enviar Notificações  
+**Tarefa:** Serviço Negociar Ativos, Serviço Recomendar com IA  
+**Entidade:** Serviço Cliente, Serviço Carteira, Serviço Ativo, Serviço LLM  
+**Utilitário:** Serviço Enviar Notificações, Serviço Validar Dados, Serviço Autenticar Usuário  
 
 ---
 
